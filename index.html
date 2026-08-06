@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Loan Approval Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Loan Approval Prediction</h2>
+
+<form action="/predict" method="POST">
+
+<input type="number" name="income" placeholder="Applicant Income" required>
+
+<input type="number" name="loanamount" placeholder="Loan Amount" required>
+
+<button type="submit">Predict</button>
+
+</form>
+
+<h2>{{ prediction }}</h2>
+
+</div>
+
+</body>
+</html>
